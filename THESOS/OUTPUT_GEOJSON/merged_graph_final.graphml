@@ -1039,15 +1039,15 @@
       <data key="d2">11052731.076236868</data>
       <data key="d3">1</data>
     </node>
-    <node id="12597196458">
-      <data key="d1">8162101.869720087</data>
-      <data key="d2">11052293.818254689</data>
-      <data key="d3">1</data>
-    </node>
     <node id="1125743482">
       <data key="d1">8162184.260737919</data>
       <data key="d2">11052767.485345174</data>
       <data key="d3">3</data>
+    </node>
+    <node id="12597196458">
+      <data key="d1">8162101.869720087</data>
+      <data key="d2">11052293.818254689</data>
+      <data key="d3">1</data>
     </node>
     <node id="334408974">
       <data key="d1">8162117.593999775</data>
@@ -2142,11 +2142,6 @@
       <data key="d2">11052933.736988459</data>
       <data key="d3">1</data>
     </node>
-    <node id="7975447123">
-      <data key="d1">8161038.142295307</data>
-      <data key="d2">11053278.621778704</data>
-      <data key="d3">3</data>
-    </node>
     <node id="1553702896">
       <data key="d1">8162591.719477801</data>
       <data key="d2">11052391.987916796</data>
@@ -2165,6 +2160,16 @@
     <node id="1125749185">
       <data key="d1">8160922.121278962</data>
       <data key="d2">11053307.242584344</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="7975447123">
+      <data key="d1">8161038.142295307</data>
+      <data key="d2">11053278.621778704</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="7975586278">
+      <data key="d1">8160834.964719928</data>
+      <data key="d2">11053309.722152242</data>
       <data key="d3">3</data>
     </node>
     <node id="1125743678">
@@ -2235,11 +2240,6 @@
     <node id="1125749188">
       <data key="d1">8161068.573582993</data>
       <data key="d2">11054142.550594522</data>
-      <data key="d3">3</data>
-    </node>
-    <node id="7975586278">
-      <data key="d1">8160834.964719928</data>
-      <data key="d2">11053309.722152242</data>
       <data key="d3">3</data>
     </node>
     <node id="1125823572">
@@ -5140,7 +5140,7 @@
       <data key="d5">[97185660, 1188951879]</data>
       <data key="d6">residential</data>
       <data key="d7">2</data>
-      <data key="d8">['F. Ll. Laya Street', 'Caymito Street']</data>
+      <data key="d8">['Caymito Street', 'F. Ll. Laya Street']</data>
       <data key="d9">False</data>
       <data key="d10">False</data>
       <data key="d11">148.2702472046379</data>
@@ -5347,7 +5347,7 @@
       <data key="d5">[97185660, 1188951879]</data>
       <data key="d6">residential</data>
       <data key="d7">2</data>
-      <data key="d8">['F. Ll. Laya Street', 'Caymito Street']</data>
+      <data key="d8">['Caymito Street', 'F. Ll. Laya Street']</data>
       <data key="d9">False</data>
       <data key="d10">True</data>
       <data key="d11">148.2702472046379</data>
@@ -10557,14 +10557,24 @@
       <data key="d14">4.567978200364913</data>
     </edge>
     <edge source="1564924975" target="7975707085" id="0">
-      <data key="d5">999999921</data>
+      <data key="d5">999999914</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">41.68</data>
-      <data key="d12">LINESTRING (636344.227495044 910285.4943386234, 636373.8189087983 910256.2783802829)</data>
+      <data key="d11">124.65</data>
+      <data key="d12">LINESTRING (636309.2376262438 910300.3332071006, 636348.4613704592 910285.6741823085, 636382.9392596224 910306.9944949583, 636417.5100533554 910272.4849058945, 636432.9516907338 910284.2302506164)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">4.2123663586384374</data>
+      <data key="d14">12.597683939642064</data>
+    </edge>
+    <edge source="1564924975" target="7975707085" id="1">
+      <data key="d5">999999917</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">37.56</data>
+      <data key="d12">LINESTRING (636348.4350284602 910285.6916187997, 636372.0057679688 910256.5981256831)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">3.7959808164697626</data>
     </edge>
     <edge source="6965447289" target="7979619245" id="0">
       <data key="d5">97183863</data>
@@ -10577,16 +10587,6 @@
       <data key="d12">LINESTRING (636361.8626643517 910572.7293376653, 636402.0859297713 910610.7160657122, 636460.1817185406 910668.5739408619)</data>
       <data key="d13">28.4375</data>
       <data key="d14">17.421378402640403</data>
-    </edge>
-    <edge source="6965447289" target="7979619245" id="1">
-      <data key="d5">999999909</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">127.35</data>
-      <data key="d12">LINESTRING (636341.4051495418 910587.6218931372, 636413.6566378812 910691.9662558468)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">12.870557959995319</data>
     </edge>
     <edge source="6965447289" target="1125749168" id="0">
       <data key="d5">97183863</data>
@@ -10614,64 +10614,44 @@
       <data key="d14">15.022898106160222</data>
     </edge>
     <edge source="6965447289" target="6965447289" id="0">
-      <data key="d5">999999903</data>
+      <data key="d5">999999902</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">64.31</data>
-      <data key="d12">LINESTRING (636266.6341014558 910486.0196763935, 636251.5637091608 910504.8636928541, 636270.5265703017 910521.8244870516, 636255.6563453808 910540.669104608, 636231.7949593603 910554.3158488708, 636225.4058538621 910549.1260291284, 636232.8406487925 910539.8031421672, 636243.2261747201 910547.1926582995, 636242.2315288065 910545.2010967594)</data>
+      <data key="d11">97.95</data>
+      <data key="d12">LINESTRING (636282.0559725757 910627.2642131157, 636362.9913194812 910572.2840784169)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">6.499454907006668</data>
+      <data key="d14">9.899263071704294</data>
     </edge>
     <edge source="6965447289" target="6965447289" id="1">
       <data key="d5">999999904</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">36.21</data>
-      <data key="d12">LINESTRING (636255.6842111144 910540.783306867, 636249.4513678047 910507.1896496518, 636251.5703842863 910505.0024224347)</data>
+      <data key="d11">59.54</data>
+      <data key="d12">LINESTRING (636306.698806968 910610.4662872903, 636331.4795735407 910645.6960008555, 636363.679747224 910627.8166779799)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">3.6595438062931334</data>
+      <data key="d14">6.017377471049245</data>
     </edge>
     <edge source="6965447289" target="6965447289" id="2">
-      <data key="d5">999999907</data>
+      <data key="d5">999999905</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">94.31</data>
-      <data key="d12">LINESTRING (636362.3629742129 910573.2355337712, 636284.0189213817 910625.5601832776)</data>
+      <data key="d11">41.05</data>
+      <data key="d12">LINESTRING (636362.0226290589 910625.7619281459, 636396.6156674528 910603.7220512928)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">9.531388466487309</data>
+      <data key="d14">4.148695753889343</data>
     </edge>
     <edge source="6965447289" target="6965447289" id="3">
-      <data key="d5">999999908</data>
+      <data key="d5">999999906</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">41.91</data>
-      <data key="d12">LINESTRING (636293.6491708736 910619.2996138857, 636316.6781896537 910654.1432422508)</data>
+      <data key="d11">25.62</data>
+      <data key="d12">LINESTRING (636267.2993361254 910485.9715874131, 636253.1252619816 910507.2061162501, 636271.1598097064 910521.9657672711, 636255.1378678861 910540.4925535931, 636236.5440726248 910559.9598665902, 636226.2834522745 910550.4500682565, 636255.488385046 910536.7288636602, 636253.1522573194 910507.2201836039)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">4.235611182594455</data>
-    </edge>
-    <edge source="6965447289" target="6965447289" id="4">
-      <data key="d5">999999910</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">34.53</data>
-      <data key="d12">LINESTRING (636395.9291822464 910605.4715800997, 636366.6057451329 910623.6510223357)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">3.4897555269622176</data>
-    </edge>
-    <edge source="6965447289" target="6965447289" id="5">
-      <data key="d5">999999913</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">60.15</data>
-      <data key="d12">LINESTRING (636316.5865758215 910654.1268189842, 636323.5742348391 910661.4298205462, 636372.8908841889 910632.9421976075)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">6.079026786758685</data>
+      <data key="d14">2.589271259796467</data>
     </edge>
     <edge source="1321728197" target="7975707092" id="0">
       <data key="d5">97189268</data>
@@ -10790,16 +10770,6 @@
       <data key="d13">60.0</data>
       <data key="d14">2.2031405335297767</data>
     </edge>
-    <edge source="13251360052" target="12597196458" id="0">
-      <data key="d5">999999925</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">130.32</data>
-      <data key="d12">LINESTRING (636881.7656130946 910473.1112390584, 637009.5318920276 910446.9482678827)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">13.170719382383902</data>
-    </edge>
     <edge source="1125743491" target="1125749162" id="0">
       <data key="d5">97183359</data>
       <data key="d6">tertiary</data>
@@ -10834,14 +10804,14 @@
       <data key="d14">19.942745634023638</data>
     </edge>
     <edge source="1125743491" target="7975707085" id="0">
-      <data key="d5">999999924</data>
+      <data key="d5">999999918</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">107.64</data>
-      <data key="d12">LINESTRING (636278.5900319866 910204.9646731282, 636306.9615390718 910203.1557004853, 636332.9051569856 910192.6684968689, 636356.8213420104 910220.3804663522, 636373.3490257582 910255.9274161782)</data>
+      <data key="d11">84.19</data>
+      <data key="d12">LINESTRING (636284.999058853 910231.9207130128, 636318.3099010468 910226.6520843244, 636330.2962964573 910252.5836874783, 636344.7064665424 910257.753180192, 636357.6047509417 910274.4356694489)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">10.878577611416539</data>
+      <data key="d14">8.508616212422504</data>
     </edge>
     <edge source="1564924968" target="1564924975" id="0">
       <data key="d5">143019397</data>
@@ -10852,16 +10822,6 @@
       <data key="d12">LINESTRING (636286.5362661998 910305.1499187499, 636291.8359103214 910311.9890213084, 636295.9147905693 910318.171933746, 636299.0446127856 910321.3331104772, 636301.9603395788 910322.4810915819, 636305.3982329112 910322.2042221333, 636315.3815005014 910317.7898408163)</data>
       <data key="d13">30.0</data>
       <data key="d14">4.567978200364913</data>
-    </edge>
-    <edge source="1564924968" target="7975447123" id="0">
-      <data key="d5">999999916</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">21.23</data>
-      <data key="d12">LINESTRING (636255.4755681005 910317.6864502955, 636250.7513468555 910303.7694058601, 636236.5902622398 910308.0032904369)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">2.1455983155924665</data>
     </edge>
     <edge source="7975707085" target="1125743480" id="0">
       <data key="d5">855252469</data>
@@ -10874,64 +10834,24 @@
       <data key="d14">16.822769127977832</data>
     </edge>
     <edge source="7975707085" target="7975707085" id="0">
-      <data key="d5">999999917</data>
+      <data key="d5">999999915</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">43.42</data>
-      <data key="d12">LINESTRING (636405.6929285526 910259.1004690194, 636399.6743704961 910266.9424007807, 636428.1169030671 910296.0907086269)</data>
+      <data key="d11">19.29</data>
+      <data key="d12">LINESTRING (636417.566671479 910272.5548926345, 636400.4012540953 910264.7267496041, 636408.6408708629 910255.5448968115)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">4.3882185050883145</data>
-    </edge>
-    <edge source="7975707085" target="7975707085" id="1">
-      <data key="d5">999999918</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">40.82</data>
-      <data key="d12">LINESTRING (636410.4285788265 910278.4092362372, 636381.5670994805 910307.1419377171)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">4.125450929933326</data>
-    </edge>
-    <edge source="7975707085" target="7975707085" id="2">
-      <data key="d5">999999919</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">28.6</data>
-      <data key="d12">LINESTRING (636400.1539076895 910266.9438839157, 636373.5719896483 910256.3808560849)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">2.8904433267048777</data>
-    </edge>
-    <edge source="7975707085" target="7975707085" id="3">
-      <data key="d5">999999922</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">21.14</data>
-      <data key="d12">LINESTRING (636354.6542277727 910274.6068870012, 636343.2402743825 910256.9060350156)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">2.136502514914025</data>
-    </edge>
-    <edge source="7975707085" target="1564924975" id="0">
-      <data key="d5">999999920</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">74.19</data>
-      <data key="d12">LINESTRING (636381.9649121774 910307.3204011357, 636344.0089712511 910285.4936624325, 636308.5752170314 910296.0215745046)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">7.497971692595624</data>
+      <data key="d14">1.9495332787460518</data>
     </edge>
     <edge source="7975707085" target="1125743491" id="0">
-      <data key="d5">999999923</data>
+      <data key="d5">999999916</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">61.42</data>
-      <data key="d12">LINESTRING (636343.606845975 910256.9165279258, 636326.9220750501 910246.5097395517, 636317.1557470004 910224.7922867339, 636288.6237144256 910229.5885446485)</data>
+      <data key="d11">138.62</data>
+      <data key="d12">LINESTRING (636400.4534704057 910264.7274239389, 636371.9949439531 910256.5931766734, 636337.9850790631 910209.6111575466, 636325.3077591505 910191.3584095908, 636276.6948135821 910202.3778893437)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">6.207378640776699</data>
+      <data key="d14">14.009554333840214</data>
     </edge>
     <edge source="7979619245" target="1125749161" id="0">
       <data key="d5">[97183864, 97183855, 97183863]</data>
@@ -10958,6 +10878,16 @@
       <data key="d13">28.4375</data>
       <data key="d14">17.421378402640403</data>
     </edge>
+    <edge source="7979619245" target="6965447289" id="1">
+      <data key="d5">999999903</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">148.22</data>
+      <data key="d12">LINESTRING (636422.6050572117 910710.2351056844, 636413.261105201 910689.5174032701, 636334.5759644676 910591.5852000298)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">14.979773072874018</data>
+    </edge>
     <edge source="7979619245" target="9662112799" id="0">
       <data key="d5">[855729472, 1051422216]</data>
       <data key="d6">unclassified</data>
@@ -10969,24 +10899,14 @@
       <data key="d14">57.5368523752558</data>
     </edge>
     <edge source="7979619245" target="7979619245" id="0">
-      <data key="d5">999999911</data>
+      <data key="d5">999999901</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">103.55</data>
-      <data key="d12">LINESTRING (636460.7854887513 910668.3547482932, 636433.9347811331 910704.9936938942, 636376.0072631605 910727.6023028978)</data>
+      <data key="d11">103.75</data>
+      <data key="d12">LINESTRING (636377.7256496609 910726.7554799189, 636428.4003029461 910707.9527074449, 636462.2719752516 910666.8408215634)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">10.465224002807345</data>
-    </edge>
-    <edge source="7979619245" target="7979619245" id="1">
-      <data key="d5">999999912</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">19.72</data>
-      <data key="d12">LINESTRING (636413.6375031756 910692.0127638116, 636423.2103397918 910709.1686110965)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">1.9929909930986076</data>
+      <data key="d14">10.485436893203882</data>
     </edge>
     <edge source="1125749168" target="1125749185" id="0">
       <data key="d5">97183863</data>
@@ -11011,14 +10931,14 @@
       <data key="d14">7.919250561486541</data>
     </edge>
     <edge source="1125749168" target="7975447123" id="1">
-      <data key="d5">999999914</data>
+      <data key="d5">999999907</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">36.2</data>
-      <data key="d12">LINESTRING (636217.5851232929 910441.2281128685, 636240.536059285 910413.3709898163)</data>
+      <data key="d11">46.7</data>
+      <data key="d12">LINESTRING (636217.3206185536 910441.6194819696, 636244.4007310012 910403.7675975558)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">3.658533161773307</data>
+      <data key="d14">4.719709907591532</data>
     </edge>
     <edge source="1125749168" target="6965447289" id="0">
       <data key="d5">97183863</data>
@@ -11031,6 +10951,16 @@
       <data key="d12">LINESTRING (636143.8430925563 910369.6627172872, 636156.5738341596 910385.1830788398, 636173.8819989207 910402.4094481135, 636266.4791573861 910485.729346468, 636321.2868527496 910534.730508607, 636361.8626643517 910572.7293376653)</data>
       <data key="d13">28.4375</data>
       <data key="d14">37.82277261349491</data>
+    </edge>
+    <edge source="1125749168" target="7975586278" id="0">
+      <data key="d5">999999908</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">74.88</data>
+      <data key="d12">LINESTRING (636160.8883767326 910389.9916238593, 636143.0985367417 910404.5297306267, 636086.9731282695 910377.6055861297)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">7.567706164463679</data>
     </edge>
     <edge source="7975707092" target="1030436586" id="0">
       <data key="d5">97189268</data>
@@ -11519,6 +11449,16 @@
       <data key="d13">30.0</data>
       <data key="d14">57.53685237525578</data>
     </edge>
+    <edge source="9662112799" target="12597196458" id="0">
+      <data key="d5">999999919</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">141.93</data>
+      <data key="d12">LINESTRING (636874.7404220656 910473.6470219103, 636916.6993993828 910473.3732587994, 637014.148514036 910446.4327281961)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">14.344077669902912</data>
+    </edge>
     <edge source="334408962" target="13251360066" id="0">
       <data key="d5">1444119033</data>
       <data key="d6">residential</data>
@@ -11814,36 +11754,6 @@
       <data key="d13">30.0</data>
       <data key="d14">10.471704217664076</data>
     </edge>
-    <edge source="12597196458" target="13251360054" id="0">
-      <data key="d5">971617818</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">True</data>
-      <data key="d11">138.90195780615898</data>
-      <data key="d12">LINESTRING (637019.4652852977 910453.3542201434, 636941.674231509 910473.0386778963, 636908.5453936474 910484.745545403, 636887.9317675895 910496.1706443949)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">16.668234936739076</data>
-    </edge>
-    <edge source="12597196458" target="13251360052" id="0">
-      <data key="d5">999999926</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">16.76</data>
-      <data key="d12">LINESTRING (636951.8744266038 910459.1331985678, 636941.774762133 910445.8217269557)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">1.6938402152298513</data>
-    </edge>
-    <edge source="12597196458" target="12597196458" id="0">
-      <data key="d5">999999927</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">23.29</data>
-      <data key="d12">LINESTRING (636990.1590815029 910451.0094262285, 636980.5445826534 910429.9145743136)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">2.353791086676804</data>
-    </edge>
     <edge source="1125743482" target="1125743493" id="0">
       <data key="d5">97183357</data>
       <data key="d6">tertiary</data>
@@ -11875,6 +11785,36 @@
       <data key="d12">LINESTRING (636905.8811441484 910200.5934639632, 636892.8319172878 910188.3560619853, 636882.0893656868 910178.282120123, 636864.0576711532 910159.9584670023, 636852.7977681531 910146.2006480029)</data>
       <data key="d13">28.4375</data>
       <data key="d14">9.656683709089695</data>
+    </edge>
+    <edge source="12597196458" target="13251360054" id="0">
+      <data key="d5">971617818</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">True</data>
+      <data key="d11">138.90195780615898</data>
+      <data key="d12">LINESTRING (637019.4652852977 910453.3542201434, 636941.674231509 910473.0386778963, 636908.5453936474 910484.745545403, 636887.9317675895 910496.1706443949)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">16.668234936739076</data>
+    </edge>
+    <edge source="12597196458" target="12597196458" id="0">
+      <data key="d5">999999920</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">22.96</data>
+      <data key="d12">LINESTRING (636991.7274621343 910452.6523200141, 636982.5897148389 910431.6980128689)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">2.320439817522517</data>
+    </edge>
+    <edge source="12597196458" target="13251360052" id="0">
+      <data key="d5">999999921</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">23.16</data>
+      <data key="d12">LINESTRING (636951.4547229547 910463.7713216386, 636940.2965757563 910443.5835961953)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">2.340652707919055</data>
     </edge>
     <edge source="334408974" target="1125718846" id="0">
       <data key="d5">97181950</data>
@@ -12150,7 +12090,7 @@
     <edge source="1125736040" target="1030436586" id="0">
       <data key="d5">[1306075136, 1036718131, 1036718132]</data>
       <data key="d6">tertiary</data>
-      <data key="d8">['Salvador T. Lluch Street', 'Lluch Street']</data>
+      <data key="d8">['Lluch Street', 'Salvador T. Lluch Street']</data>
       <data key="d9">False</data>
       <data key="d10">False</data>
       <data key="d11">156.8142619585611</data>
@@ -12259,7 +12199,7 @@
     <edge source="1556604553" target="1125743550" id="0">
       <data key="d5">[97185664, 97183357]</data>
       <data key="d6">tertiary</data>
-      <data key="d8">['Villa Verde Road', 'A. Rigodon Street']</data>
+      <data key="d8">['A. Rigodon Street', 'Villa Verde Road']</data>
       <data key="d9">False</data>
       <data key="d10">[False, True]</data>
       <data key="d11">261.0709448440962</data>
@@ -12410,6 +12350,16 @@
       <data key="d13">30.0</data>
       <data key="d14">23.797407883445644</data>
     </edge>
+    <edge source="1030436586" target="1125743480" id="1">
+      <data key="d5">999999923</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">19.98</data>
+      <data key="d12">LINESTRING (636454.3552318339 910116.8182499731, 636445.8413156604 910122.7436913262, 636451.6881686382 910136.5086725288)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">2.019267750614107</data>
+    </edge>
     <edge source="1030436586" target="1030435276" id="0">
       <data key="d5">97189268</data>
       <data key="d6">secondary</data>
@@ -12422,10 +12372,20 @@
       <data key="d13">29.666666666666668</data>
       <data key="d14">16.513332077927743</data>
     </edge>
+    <edge source="1030436586" target="1030435276" id="1">
+      <data key="d5">999999922</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">120.74</data>
+      <data key="d12">LINESTRING (636474.431267684 910128.0758948495, 636466.3967086864 910113.2425755659, 636454.3558320677 910116.8226053017, 636447.8461205765 910106.4929388644, 636439.6756441335 910110.4666328424, 636434.5158905205 910100.8867616475, 636442.0136756962 910096.3902515557, 636445.0272030493 910094.9271884867, 636406.5053759614 910028.7648295009)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">12.202521932389752</data>
+    </edge>
     <edge source="1030436586" target="1125736040" id="0">
       <data key="d5">[1306075136, 1036718131, 1036718132]</data>
       <data key="d6">tertiary</data>
-      <data key="d8">['Salvador T. Lluch Street', 'Lluch Street']</data>
+      <data key="d8">['Lluch Street', 'Salvador T. Lluch Street']</data>
       <data key="d9">False</data>
       <data key="d10">True</data>
       <data key="d11">156.81426195856108</data>
@@ -15570,7 +15530,7 @@
     <edge source="1556163150" target="1125728492" id="0">
       <data key="d5">[853677955, 97181943]</data>
       <data key="d6">residential</data>
-      <data key="d8">['San Miguel Street', 'Benito Labao Street']</data>
+      <data key="d8">['Benito Labao Street', 'San Miguel Street']</data>
       <data key="d9">False</data>
       <data key="d10">[False, True]</data>
       <data key="d11">96.54784093677523</data>
@@ -15876,7 +15836,7 @@
     <edge source="1125728498" target="1125749162" id="0">
       <data key="d5">[97181952, 97183859, 97183359]</data>
       <data key="d6">tertiary</data>
-      <data key="d8">['Benito Labao Street', 'Benito Labao Street Extension']</data>
+      <data key="d8">['Benito Labao Street Extension', 'Benito Labao Street']</data>
       <data key="d9">False</data>
       <data key="d10">[False, True]</data>
       <data key="d11">115.7965435331603</data>
@@ -15888,7 +15848,7 @@
     <edge source="1125728498" target="1125728486" id="0">
       <data key="d5">[97181953, 853677954]</data>
       <data key="d6">residential</data>
-      <data key="d8">['Fortaleza Street', 'M. Actub Street']</data>
+      <data key="d8">['M. Actub Street', 'Fortaleza Street']</data>
       <data key="d9">False</data>
       <data key="d10">[False, True]</data>
       <data key="d11">75.26640851646691</data>
@@ -15966,7 +15926,7 @@
     <edge source="1125728486" target="1125728498" id="0">
       <data key="d5">[97181953, 853677954]</data>
       <data key="d6">residential</data>
-      <data key="d8">['Fortaleza Street', 'M. Actub Street']</data>
+      <data key="d8">['M. Actub Street', 'Fortaleza Street']</data>
       <data key="d9">False</data>
       <data key="d10">[False, True]</data>
       <data key="d11">75.2664085164669</data>
@@ -16213,7 +16173,7 @@
       <data key="d5">[30288546, 855733837]</data>
       <data key="d6">tertiary</data>
       <data key="d7">2</data>
-      <data key="d8">['Seminary Drive', 'Tino Badelles Extension']</data>
+      <data key="d8">['Tino Badelles Extension', 'Seminary Drive']</data>
       <data key="d9">False</data>
       <data key="d10">True</data>
       <data key="d11">194.79999573107585</data>
@@ -16295,7 +16255,7 @@
       <data key="d5">[30288546, 855733837]</data>
       <data key="d6">tertiary</data>
       <data key="d7">2</data>
-      <data key="d8">['Seminary Drive', 'Tino Badelles Extension']</data>
+      <data key="d8">['Tino Badelles Extension', 'Seminary Drive']</data>
       <data key="d9">False</data>
       <data key="d10">False</data>
       <data key="d11">194.79999573107585</data>
@@ -16552,7 +16512,7 @@
     <edge source="1125761656" target="1553543948" id="0">
       <data key="d5">[97185594, 97185589]</data>
       <data key="d6">unclassified</data>
-      <data key="d8">['Narra Street', 'Mahogany Street']</data>
+      <data key="d8">['Mahogany Street', 'Narra Street']</data>
       <data key="d9">False</data>
       <data key="d10">True</data>
       <data key="d11">253.1345703495562</data>
@@ -17188,7 +17148,7 @@
     <edge source="1553543948" target="1125761656" id="0">
       <data key="d5">[97185594, 97185589]</data>
       <data key="d6">unclassified</data>
-      <data key="d8">['Narra Street', 'Mahogany Street']</data>
+      <data key="d8">['Mahogany Street', 'Narra Street']</data>
       <data key="d9">False</data>
       <data key="d10">False</data>
       <data key="d11">253.1345703495562</data>
@@ -18862,46 +18822,6 @@
       <data key="d13">30.0</data>
       <data key="d14">11.215585427874869</data>
     </edge>
-    <edge source="7975447123" target="7975447124" id="0">
-      <data key="d5">855227909</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">True</data>
-      <data key="d11">37.314024886774654</data>
-      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636173.441909014 910295.3015375836)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">4.477682986412959</data>
-    </edge>
-    <edge source="7975447123" target="7975447124" id="1">
-      <data key="d5">[143019376, 855227909]</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">False</data>
-      <data key="d11">182.65487061852502</data>
-      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636201.497885613 910335.1965972487, 636207.5410463803 910340.2797848859, 636216.0920920117 910343.0264577809, 636230.3583296005 910342.9157560805, 636240.258315819 910340.4915195104, 636243.7837820909 910336.8312066193, 636244.3468249975 910332.8742285041, 636242.8092246797 910327.8049672358, 636237.4722004398 910311.6771412372, 636229.4825542932 910291.2506600269, 636219.1204495517 910272.1106183331, 636215.8770737317 910270.0438271767, 636210.6333323627 910270.0607906323, 636207.2363220141 910271.3661765651, 636173.441909014 910295.3015375836)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">21.918584474223003</data>
-    </edge>
-    <edge source="7975447123" target="1125749168" id="0">
-      <data key="d5">855729471</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">False</data>
-      <data key="d11">65.9937546790545</data>
-      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636143.8430925563 910369.6627172872)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">7.919250561486541</data>
-    </edge>
-    <edge source="7975447123" target="1564924968" id="0">
-      <data key="d5">999999915</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">49.01</data>
-      <data key="d12">LINESTRING (636241.2832324237 910322.3126152366, 636288.026191545 910307.5293781712)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">4.95316879167154</data>
-    </edge>
     <edge source="1553702896" target="1553702899" id="0">
       <data key="d5">141934421</data>
       <data key="d6">residential</data>
@@ -18988,6 +18908,86 @@
       <data key="d12">LINESTRING (636128.9870542525 910350.3097710647, 636107.3040494107 910362.0636451715, 636098.1626309354 910368.559548975, 636086.5688284112 910377.2594530475)</data>
       <data key="d13">30.0</data>
       <data key="d14">6.050328311385516</data>
+    </edge>
+    <edge source="7975447123" target="7975447124" id="0">
+      <data key="d5">855227909</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">True</data>
+      <data key="d11">37.314024886774654</data>
+      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636173.441909014 910295.3015375836)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">4.477682986412959</data>
+    </edge>
+    <edge source="7975447123" target="7975447124" id="1">
+      <data key="d5">[143019376, 855227909]</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">False</data>
+      <data key="d11">182.65487061852502</data>
+      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636201.497885613 910335.1965972487, 636207.5410463803 910340.2797848859, 636216.0920920117 910343.0264577809, 636230.3583296005 910342.9157560805, 636240.258315819 910340.4915195104, 636243.7837820909 910336.8312066193, 636244.3468249975 910332.8742285041, 636242.8092246797 910327.8049672358, 636237.4722004398 910311.6771412372, 636229.4825542932 910291.2506600269, 636219.1204495517 910272.1106183331, 636215.8770737317 910270.0438271767, 636210.6333323627 910270.0607906323, 636207.2363220141 910271.3661765651, 636173.441909014 910295.3015375836)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">21.918584474223003</data>
+    </edge>
+    <edge source="7975447123" target="1125749168" id="0">
+      <data key="d5">855729471</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">False</data>
+      <data key="d11">65.9937546790545</data>
+      <data key="d12">LINESTRING (636193.6261206095 910326.5250074193, 636143.8430925563 910369.6627172872)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">7.919250561486541</data>
+    </edge>
+    <edge source="7975447123" target="1564924968" id="0">
+      <data key="d5">999999912</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">53.47</data>
+      <data key="d12">LINESTRING (636242.229986063 910326.8395076431, 636293.6645713554 910312.1133563454)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">5.403916247514329</data>
+    </edge>
+    <edge source="7975447123" target="1564924968" id="1">
+      <data key="d5">999999913</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">25.57</data>
+      <data key="d12">LINESTRING (636236.448724933 910309.9084354822, 636251.7701538547 910304.8605613826, 636258.9272206747 910322.0809634012)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">2.5842180371973327</data>
+    </edge>
+    <edge source="7975586278" target="7975586277" id="0">
+      <data key="d5">855243713</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">False</data>
+      <data key="d11">25.081852038124588</data>
+      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636069.7451111887 910395.773651804)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">3.0098222445749507</data>
+    </edge>
+    <edge source="7975586278" target="1125749185" id="0">
+      <data key="d5">855243713</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">True</data>
+      <data key="d11">50.419402594879294</data>
+      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636098.1626309354 910368.559548975, 636107.3040494107 910362.0636451715, 636128.9870542525 910350.3097710647)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">6.050328311385515</data>
+    </edge>
+    <edge source="7975586278" target="7975683178" id="0">
+      <data key="d5">855252468</data>
+      <data key="d6">residential</data>
+      <data key="d9">False</data>
+      <data key="d10">False</data>
+      <data key="d11">58.817639719179965</data>
+      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636075.7454770114 910368.3465543818, 636058.497452901 910353.0334286017, 636043.7073903831 910337.2745283685)</data>
+      <data key="d13">30.0</data>
+      <data key="d14">7.058116766301596</data>
     </edge>
     <edge source="1125743678" target="1125743502" id="0">
       <data key="d5">97183345</data>
@@ -19194,14 +19194,14 @@
       <data key="d14">1.5589811549010644</data>
     </edge>
     <edge source="1125744804" target="1125744804" id="0">
-      <data key="d5">999999905</data>
+      <data key="d5">999999911</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">98.28</data>
-      <data key="d12">LINESTRING (636044.126064991 910178.6887572131, 635950.5350338544 910208.8029760616)</data>
+      <data key="d11">96.19</data>
+      <data key="d12">LINESTRING (635954.7983310083 910207.0885469987, 636046.7010926204 910178.5438101591)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">9.93261434085858</data>
+      <data key="d14">9.721389636214761</data>
     </edge>
     <edge source="1564924979" target="1125749185" id="0">
       <data key="d5">97183863</data>
@@ -19237,16 +19237,6 @@
       <data key="d13">28.4375</data>
       <data key="d14">36.77273404272147</data>
     </edge>
-    <edge source="1564924979" target="1125744816" id="0">
-      <data key="d5">999999901</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">228.4</data>
-      <data key="d12">LINESTRING (636075.076309168 910245.9972675442, 636005.4119757214 910280.3332672301, 635965.2107044037 910234.141096824, 635890.9300013965 910111.3706106683)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">23.083120832845946</data>
-    </edge>
     <edge source="1125744816" target="6965439071" id="0">
       <data key="d5">331976029</data>
       <data key="d6">tertiary</data>
@@ -19263,7 +19253,7 @@
       <data key="d5">[1036718154, 744231827, 97183860]</data>
       <data key="d6">tertiary</data>
       <data key="d7">4</data>
-      <data key="d8">['Quezon Avenue', 'Bacolod City Road', 'Sabayle Street']</data>
+      <data key="d8">['Sabayle Street', 'Quezon Avenue', 'Bacolod City Road']</data>
       <data key="d9">False</data>
       <data key="d10">False</data>
       <data key="d11">363.683958850105</data>
@@ -19342,7 +19332,7 @@
       <data key="d5">[1036718154, 744231827, 97183860]</data>
       <data key="d6">tertiary</data>
       <data key="d7">4</data>
-      <data key="d8">['Quezon Avenue', 'Bacolod City Road', 'Sabayle Street']</data>
+      <data key="d8">['Sabayle Street', 'Quezon Avenue', 'Bacolod City Road']</data>
       <data key="d9">False</data>
       <data key="d10">True</data>
       <data key="d11">363.683958850105</data>
@@ -19363,46 +19353,6 @@
       <data key="d15">30</data>
       <data key="d13">30.0</data>
       <data key="d14">27.196831234899644</data>
-    </edge>
-    <edge source="7975586278" target="7975586277" id="0">
-      <data key="d5">855243713</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">False</data>
-      <data key="d11">25.081852038124588</data>
-      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636069.7451111887 910395.773651804)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">3.0098222445749507</data>
-    </edge>
-    <edge source="7975586278" target="1125749185" id="0">
-      <data key="d5">855243713</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">True</data>
-      <data key="d11">50.419402594879294</data>
-      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636098.1626309354 910368.559548975, 636107.3040494107 910362.0636451715, 636128.9870542525 910350.3097710647)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">6.050328311385515</data>
-    </edge>
-    <edge source="7975586278" target="7975683178" id="0">
-      <data key="d5">855252468</data>
-      <data key="d6">residential</data>
-      <data key="d9">False</data>
-      <data key="d10">False</data>
-      <data key="d11">58.817639719179965</data>
-      <data key="d12">LINESTRING (636086.5688284112 910377.2594530475, 636075.7454770114 910368.3465543818, 636058.497452901 910353.0334286017, 636043.7073903831 910337.2745283685)</data>
-      <data key="d13">30.0</data>
-      <data key="d14">7.058116766301596</data>
-    </edge>
-    <edge source="7975586278" target="1125749168" id="0">
-      <data key="d5">999999902</data>
-      <data key="d6">manual_connector</data>
-      <data key="d8">Manual Connector</data>
-      <data key="d9">False</data>
-      <data key="d11">78.49</data>
-      <data key="d12">LINESTRING (636086.2199555787 910377.7465308015, 636122.5211737417 910402.6774845232, 636144.4189660084 910408.1152989179, 636163.3128865364 910392.7889313034)</data>
-      <data key="d13">35.62083333333334</data>
-      <data key="d14">7.932548836121183</data>
     </edge>
     <edge source="1125823572" target="6965439071" id="0">
       <data key="d5">114464181</data>
@@ -19769,15 +19719,25 @@
       <data key="d13">30.0</data>
       <data key="d14">7.0581167663015965</data>
     </edge>
-    <edge source="7975683178" target="7975683178" id="0">
-      <data key="d5">999999906</data>
+    <edge source="7975683178" target="1125744816" id="0">
+      <data key="d5">999999909</data>
       <data key="d6">manual_connector</data>
       <data key="d8">Manual Connector</data>
       <data key="d9">False</data>
-      <data key="d11">69.85</data>
-      <data key="d12">LINESTRING (636005.6475929369 910280.3856774437, 636046.692776467 910336.6171152478)</data>
+      <data key="d11">287.6</data>
+      <data key="d12">LINESTRING (636051.3999963126 910346.1563182072, 635887.902490914 910110.7430337423)</data>
       <data key="d13">35.62083333333334</data>
-      <data key="d14">7.059351970990758</data>
+      <data key="d14">29.06613639022108</data>
+    </edge>
+    <edge source="7975683178" target="1564924979" id="0">
+      <data key="d5">999999910</data>
+      <data key="d6">manual_connector</data>
+      <data key="d8">Manual Connector</data>
+      <data key="d9">False</data>
+      <data key="d11">78.66</data>
+      <data key="d12">LINESTRING (636005.9774963075 910280.7662226938, 636076.4534592825 910245.8831651744)</data>
+      <data key="d13">35.62083333333334</data>
+      <data key="d14">7.94972979295824</data>
     </edge>
     <edge source="1553647906" target="8067819856" id="0">
       <data key="d5">141929481</data>
